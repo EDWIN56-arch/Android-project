@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Button Style -->
+    <style name="ShapeAppearance.App.Button" parent="Widget.MaterialComponents.Button">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+        <item name="backgroundTint">@color/light_green</item>
+        <item name="android:textColor">@color/text_color</item>
+    </style>
+</resources>

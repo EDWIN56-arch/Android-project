@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base Theme Definition for Light Mode -->
+    <style name="Base.Theme.FoodWasteReductionApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorBackground">@color/light_background</item>
+        <item name="colorOnBackground">@color/light_on_background</item>
+        <item name="colorDivider">@color/light_divider</item>
+    </style>
+
+    <!-- Main Theme Inheriting from Base for Light Mode -->
+    <style name="Theme.FoodWasteReductionApp" parent="Base.Theme.FoodWasteReductionApp"/>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_food_storage_tips"
+        android:title="Food Storage Tips"
+        android:icon="@drawable/ic_storage_tips" />
+
+    <item
+        android:id="@+id/nav_notifications"
+        android:title="Notifications of Expiration"
+        android:icon="@drawable/ic_notifications" />
+
+
+
+</menu>

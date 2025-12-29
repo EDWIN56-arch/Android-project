@@ -1,0 +1,87 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Top Bar -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/primaryColor"
+        android:gravity="center"
+        android:padding="16dp"
+        android:text="Food Items Added"
+        android:textColor="@android:color/white"
+        android:textSize="18sp" />
+
+    <!-- Table Layout -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TableLayout
+            android:id="@+id/itemsTable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1"
+            android:background="@android:color/darker_gray">
+
+            <!-- Table Header -->
+            <TableRow
+                android:background="@android:color/white"
+                android:layout_margin="1dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No."
+                    android:padding="8dp"
+                    android:textStyle="bold"
+                    android:background="@android:color/black"
+                    android:textColor="@android:color/white" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Food Name"
+                    android:padding="8dp"
+                    android:textStyle="bold"
+                    android:background="@android:color/black"
+                    android:textColor="@android:color/white" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Manufacture Date"
+                    android:padding="8dp"
+                    android:textStyle="bold"
+                    android:background="@android:color/black"
+                    android:textColor="@android:color/white" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Expiration Date"
+                    android:padding="8dp"
+                    android:textStyle="bold"
+                    android:background="@android:color/black"
+                    android:textColor="@android:color/white" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Quantity"
+                    android:padding="8dp"
+                    android:textStyle="bold"
+                    android:background="@android:color/black"
+                    android:textColor="@android:color/white" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Description"
+                    android:padding="8dp"
+                    android:textStyle="bold"
+                    android:background="@android:color/black"
+                    android:textColor="@android:color/white" />
+            </TableRow>
+
+        </TableLayout>
+    </ScrollView>
+</LinearLayout>

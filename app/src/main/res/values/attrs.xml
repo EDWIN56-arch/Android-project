@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom Theme Attributes -->
+    <declare-styleable name="Theme">
+        <attr name="colorBackground" format="color" />
+        <attr name="colorOnBackground" format="color" />
+        <attr name="colorDivider" format="color" />
+    </declare-styleable>
+</resources>

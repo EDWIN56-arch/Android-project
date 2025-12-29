@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_share_excess_food"
+        android:title="Share Excess Food"
+        android:icon="@drawable/ic_share_excess_food" />
+
+
+    <item
+        android:id="@+id/nav_request_shared_food"
+        android:title="Request Shared Food"
+        android:icon="@drawable/ic_request_shared_food" />
+
+    <item
+        android:id="@+id/nav_donation_tracker"
+        android:title="Donation Tracker"
+        android:icon="@drawable/ic_donation_tracker" />
+
+    <item
+        android:id="@+id/nav_community_food_challenge"
+        android:title="Community Food Challenge"
+        android:icon="@drawable/ic_community_food_challenge" />
+
+</menu>

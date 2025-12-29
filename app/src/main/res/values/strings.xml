@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- General App Information -->
+    <string name="app_name">Food Waste Reduction App</string>
+    <string name="project_title">Welcome to the Food Waste Reduction App!</string>
+    <string name="project_description">
+        The Food Waste Reduction App is designed to help households and restaurants minimize food waste by offering practical solutions for managing food resources.
+        It provides users with tools for tracking food storage, managing leftovers, and sharing excess food.
+        The app promotes sustainability by offering tips on food preservation, recipes for leftovers, and enabling food sharing, thus fostering a sense of community.
+        Notifications and challenges further encourage waste reduction efforts.
+    </string>
+
+    <!-- Navigation -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="navigation_open">Open Navigation</string>
+    <string name="navigation_close">Close Navigation</string>
+    <string name="hamburger_button_desc">Open navigation menu</string>
+
+    <!-- Profile & Icons -->
+    <string name="profile_image">Profile Image</string>
+    <string name="home_icon_desc">Navigate to Home</string>
+    <string name="profile_icon_desc">Open Profile</string>
+    <string name="app_logo_description">Logo of the application</string>
+
+    <!-- Error Messages -->
+    <string name="error_fetch_tips">Failed to fetch tips. Please try again.</string>
+    <string name="error_check_connection">Failed to fetch tips. Please check your internet connection.</string>
+
+    <!-- Real-time Insights -->
+    <string name="total_waste_reduced">Total Waste Reduced: 0 kg</string>
+    <string name="items_expiring_soon">Items Expiring Soon: 0</string>
+
+    <!-- Buttons -->
+    <string name="login_button">Login</string>
+    <string name="signup_button">Sign Up</string>
+    <string name="add_waste">Add Waste</string>
+
+    <!-- Food Waste Tracking and Sharing -->
+    <string name="food_waste_tracking">Food Waste Tracking</string>
+    <string name="food_sharing">Food Sharing</string>
+
+    <!-- Content Descriptions -->
+    <string name="food_waste_tracking_icon">Food Waste Tracking Icon</string>
+    <string name="food_sharing_icon">Food Sharing Icon</string>
+
+    <!-- Input Field Hints -->
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="select_food_type">Select Food Type</string>
+    <string name="toggle_password_visibility">Show/Hide Password</string>
+    <string name="toggle_confirm_password_visibility">Show/Hide Confirm Password</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_update">Profile Update</string>
+    <string name="account_settings">Account Settings</string>
+
+    <!-- Dropdown Options -->
+    <string name="select_category">Select Category</string>
+    <string name="select_unit">Select Unit</string>
+
+    <!-- String Arrays -->
+    <string-array name="quantity_units">
+        <item>kgs</item>
+        <item>grms</item>
+        <item>pcs</item>
+        <item>Ltrs</item>
+    </string-array>
+    <string-array name="food_types">
+        <item>Vegetables</item>
+        <item>Fruits</item>
+        <item>Meat</item>
+        <item>Dairy</item>
+        <item>Grains</item>
+        <item>Others</item>
+    </string-array>
+
+</resources>

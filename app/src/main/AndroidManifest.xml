@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions for camera, vibration, and internet -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.SET_ALARM"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+    <uses-permission android:name="android.permission.USE_CREDENTIALS" />
+
+    <!-- Indicate the camera is not required -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FoodWasteReductionApp"
+        tools:targetApi="31"
+        android:enableOnBackInvokedCallback="true">
+
+        <!-- Required meta-data for Google Play Services -->
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+
+        <!-- LoginActivity with singleTask launchMode -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ShareDetailsActivity" />
+        <activity android:name=".ShareExcessFoodActivity" />
+        <activity android:name=".RequestSharedFoodActivity" />
+        <activity android:name=".DonationTrackerActivity" />
+        <activity android:name=".CommunityFoodChallengeActivity" />
+        <activity android:name=".UpdateFoodItemActivity" />
+        <activity android:name=".ResetPasswordActivity" />
+        <activity android:name=".SettingsActivity" />
+        <activity android:name=".PasswordManagementActivity" />
+        <activity android:name=".LoginPreferencesActivity" />
+        <activity android:name=".AccountSettingsActivity" />
+        <activity android:name=".ViewAddedItemsActivity" />
+        <activity android:name=".SignupActivity" />
+        <activity android:name=".HomePageActivity" />
+        <activity android:name=".ProfileActivity" />
+        <activity android:name=".FoodWasteTrackingActivity" />
+        <activity android:name=".FoodSharingActivity" />
+        <activity android:name=".ToExpireActivity" />
+        <activity android:name=".ProfileUpdateActivity" />
+        <activity android:name=".FoodStorageTipsActivity" />
+
+    </application>
+
+</manifest>

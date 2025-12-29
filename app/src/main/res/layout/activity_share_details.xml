@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <TextView
+            android:id="@+id/textViewFoodName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Food Name"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:layout_gravity="center_horizontal"
+            android:textStyle="bold" />
+
+        <!-- Food Item Name -->
+
+        <!-- Sender Full Name -->
+        <EditText
+            android:id="@+id/editSenderName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name of Sender"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Receiver Full Name -->
+        <EditText
+            android:id="@+id/editReceiverName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name of Receiver"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Sender Phone Number -->
+        <EditText
+            android:id="@+id/editSenderPhoneNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone Number of Sender"
+            android:inputType="phone"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Receiver Phone Number -->
+        <EditText
+            android:id="@+id/editReceiverPhoneNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone Number of Receiver"
+            android:inputType="phone"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Pickup Location -->
+        <EditText
+            android:id="@+id/editPickupLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Pickup Location"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Pickup Time -->
+        <EditText
+            android:id="@+id/editPickupTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Pickup Time"
+            android:inputType="time"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Share Button -->
+        <Button
+            android:id="@+id/buttonShare"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Share"
+            android:backgroundTint="@android:color/holo_green_dark"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="16dp" />
+
+        <!-- View Shared Item Button -->
+        <Button
+            android:id="@+id/buttonViewSharedItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Shared Item"
+            android:backgroundTint="@android:color/holo_blue_dark"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Generate Receipt Button -->
+        <Button
+            android:id="@+id/buttonGenerateReceipt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Generate Receipt"
+            android:backgroundTint="@android:color/holo_orange_dark"
+            android:textColor="@android:color/white" />
+
+
+
+
+    </LinearLayout>
+</ScrollView>
